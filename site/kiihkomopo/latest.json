@@ -1,0 +1,33 @@
+{
+ "game": "kiihkomopo",
+ "title": "Kiihkomopo",
+ "version": "0.1.0",
+ "base": 1,
+ "fingerprint": "a188cb277dedbbd1",
+ "tag": "kiihkomopo-v0.1.0",
+ "released": "2026-11-28",
+ "page": "https://github.com/janzka/games-releases/releases/tag/kiihkomopo-v0.1.0",
+ "notes": {
+  "en": "First release."
+ },
+ "files": {
+  "macos": {
+   "full": "https://github.com/janzka/games-releases/releases/download/kiihkomopo-v0.1.0/kiihkomopo-0.1.0-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/kiihkomopo-v0.1.0/kiihkomopo-0.1.0-macos.pck",
+   "sha256": "ed752a99334a3f7822b51dc70629174ae828c5e9bf0f0b880d90a440bead5462",
+   "size": 14719008,
+   "signature": "irwYPvf5usmTuA8i/einxpaLiWvpdUlg4fhl7VGOxCCsaguZTDxOmis74cs73Sz9KtJYeT8Ba9BZwHPK44x1HwzhgWG+w9q2QhtqAEAUeQ5kyZJrwwxTLhA20+BJqLlvYv6p4LVOC13RbSKCpwMkaYXpp/+NxqMGUc2SndrExf3Y5TSspmD13S4f6II09CUA+HbUXBC825Im63Mn+8Kctp9KtOSVjM7pOeF2yF2fbDKYm5ZzO3Qv+ZtZ/sa92mXPMr8I0AifcMZC8NxSye0LEh8VVtOpWl8LqFDEHjOnd9Q1f+GcVqEZNrPunm9VlxiXzDjkZprln04pCFo7pt4EoK2acMTP1EoSkg5pUgBKfaIxD1z74QX2bNucKN23elfZ5XyWY4b1+TRXERk9or82v0xr4Xeza7hfe0IVzuLuaMWkVgndlg7IV34l2Y3jnBoc2kN7uChMxURB5q0OEDZjebYd/RG4Ea/4CZ+QAOYyJxfOOJx5FgQhFJ/4auHl9jV9"
+  },
+  "windows": {
+   "full": "https://github.com/janzka/games-releases/releases/download/kiihkomopo-v0.1.0/kiihkomopo-0.1.0-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/kiihkomopo-v0.1.0/kiihkomopo-0.1.0-windows.pck",
+   "sha256": "ed752a99334a3f7822b51dc70629174ae828c5e9bf0f0b880d90a440bead5462",
+   "size": 14719008,
+   "signature": "iRyuT7ngBKyudeIbXzEjuVICOuBQl3aBzlEqRhIBpAW4y5RWsmG+1nFI+3NHeSHirsZubHt5f1V7/Qn36fnqmSjKaEE4T2GjWcBSyvlOPruxYxMoTOuthN3yN/iRgvG0DWj1/lsyirH35sMmi6BTLR64XuJvs104gfMzNyMjPX9BLOdSrcKf0Hun1opNr0fKe0YJfkBMFS8tdmmBGzWgkFu+PWGbPLmmPbG4Cn7onllkxGu3QkfN3/dZ/MzyIflSOCzmWTJ+WRRx0+hnaMw88WpzuD5NZeH+ZApDDvSm+1db6CUmxv7IEbj8ngjE7itBuldLdULz7SLptjPtIZA7i5bDqHhV4/a1Jg7DALuciJnb35KGPxIN/zrPDkJLqQPaKjlA16bpv2stIHITLgkyNW072k20HGW1M/7MDb4itgqqiZsllVopdVdYyH8dzBWBCrNIXxRi5fX2S7YuxITV359QnBRfARlO2c9gZoERY4e8dlY4cMIIb6uLQfRAqWiL"
+  },
+  "web": {
+   "zip": "kiihkomopo-0.1.0-web.zip",
+   "url": "https://games.1byte.fi/kiihkomopo/"
+  }
+ }
+}
