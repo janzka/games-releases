@@ -1,29 +1,33 @@
 {
  "game": "autopeli",
  "title": "Autopeli",
- "version": "0.1.0",
+ "version": "0.1.1",
  "base": 1,
  "fingerprint": "115cb62d2250aac6",
- "tag": "autopeli-v0.1.0",
+ "tag": "autopeli-v0.1.1",
  "released": "2026-11-28",
- "page": "https://github.com/janzka/games-releases/releases/tag/autopeli-v0.1.0",
+ "page": "https://github.com/janzka/games-releases/releases/tag/autopeli-v0.1.1",
  "notes": {
-  "en": "First release."
+  "en": "Playable in the browser."
  },
  "files": {
   "macos": {
-   "full": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.0/autopeli-0.1.0-macos.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.0/autopeli-0.1.0-macos.pck",
-   "sha256": "b33ce5c1f97b77d0c578c2e80f8104f58d0841be229d5de68b3fcbbbb3117f81",
-   "size": 273843668,
-   "signature": "aOkVFb40LBCf9V4Rvy7wAXLYbfXRqK2KDYAs2uavhyTVBL+r6KUvoF8nYCWaMu2GBFB1ECp+jqTowZaojSrLTCTMwVRMF7PoVvM1hl9adJ4ySBmuDKap+p0xIWBUlxMgpx1JGSMzR7M2vJKkXXJdYfFzO0QwQBIihDNg9NJVOLmrCAXTXIUkkgL0C8zHkdXFZtkKFoHZErEx53hPS77RbCybzsN5f/Jftgwf9zgoHMGdAuhy9b4ms3qJYaT2msK8NcmLxiVDH1YD4ERmbTTAK2ZaWX3wVArqeBxNZkqimMh+jl1K895z/i/cS+R7T2GG0DdqBJRrnj1Q7RgM/CRXd54lNeei+tuUJL0i1DHFU6lyS35qZs/7wYWPD0upEfj15V5jDWBBmcUs2RRhMbYcmRGCDloAm8M25qqsMYMOmC3wuPNWoTYEoNN9UwNtM7W+/VvVjx5Yv0a1GNAp/xsSsKYgjX+jp6IUyBye23xKG1tJTBUulMHG1YpkT01XOwLi"
+   "full": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.1/autopeli-0.1.1-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.1/autopeli-0.1.1-macos.pck",
+   "sha256": "be290e0daefad8e65eec009d9986aa2304590ffe8df8bfc488a3f40c5ef33db6",
+   "size": 273844812,
+   "signature": "p0KEnxbkvb/DdltvGhDVttmNfsFdVreXyuJPxOlpTcN9R404zGiy8+yNA2elbVmfAiQNWKzGSG5OThnbPhaRDr0MGwLE+NiCoO03FQdMJa4nlDsxdyAkycd8up4UunGCM35kRxvNSvc7Qqrxy/CBlY0bcr/VLzn0+I7KV9DOEgBwGDfR8lTQTAiglJClSW9ScXvTnocxscb+bZUmue/r0XJefN0RG3KfKePwH1oX8Oe0sRtBezPCFtb7IOhqaY3//MZTSN97X2drSRncKUjcU8Xt2Oc7xQGhR/x5uz8fDPLybP4w0Lfe53UzEYoWKd/uJdZwsVHe2fSl5Z8qIJFwf8CyGw9ASHDpIS8YW0G2yAbx5OgEbMJXn9ijCAVeffvTHI3EVToV7pxFAcEhkPfM0RRXwitSOaou78+mocR1MY7xsHmxgzcRGvbQ2b78GKYTZ4c0e46vZiGUwuiOdk4UozDPsLy+tUsYFxf8p9zVER0bGYfq/BPT6nkRu8axqS5s"
   },
   "windows": {
-   "full": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.0/autopeli-0.1.0-windows.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.0/autopeli-0.1.0-windows.pck",
-   "sha256": "b33ce5c1f97b77d0c578c2e80f8104f58d0841be229d5de68b3fcbbbb3117f81",
-   "size": 273843668,
-   "signature": "mJAlrV55R6kUdoAYBl1z7a32+UC3vG3tSQlo8vBpgxavy3HUDg9f1hXhf6j5USpTgdKINTfDfeyrFuUy6ok2ms2tV7oBDccIoYWXvBOD1IILXmi8mYAHyK2OJZ803Qakbr41PNDgArX47vb18alt4IVMQMoeOiikMriJyvCeRCHpvb05pQq673l72c7CcUBsODJxCoov1bTWjE+uF2tgdl7Cz4qpxtwZXdB0FZ2IW3L4pAVR/WdlHBRxz4Z5aNubhZIQK11llXexHoIh1x9pgn7MivnMxRMM5IMjk5qoq6oxbbk13bgxstyTBrqFesLqpqDW4mSrT4zuNKSLWts08/f35c6pMHh90GAoG3pJuGzO2vZERgMRKTKysrNjoKCI+mKyQPlFuaIndBYvtS0KcrTS3UhGejk2dvTCvOs6UFzz4ABTPtqXPbxwVmdLfodppgw86n9ETwpVg6Tarh8qdmMNYruLYGMIIlE9B6T3CGZEHfk4h1Mq5zOOSJmUutpR"
+   "full": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.1/autopeli-0.1.1-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.1/autopeli-0.1.1-windows.pck",
+   "sha256": "be290e0daefad8e65eec009d9986aa2304590ffe8df8bfc488a3f40c5ef33db6",
+   "size": 273844812,
+   "signature": "ZfSAvILf8Z5xcz/NWmzK1PwtclfoTLJJAnuQUwG272ugR3lufCOgtwz5Brgj1ze+xiHxPcZXoULfsq6fAZERjRh5ocIZ6NDNNLpmS5RfwDV56hZkNrOrC7WoeN9Pnp9jj24twC2UNfHZSz/Ku591fmFIObb6nQCji1AvRzugao2uAjPfAbmcyBsnR+ZTZY+yc8lZCPCLegT6VvHORClsbKjw/gUOwA4HzKqk+hhijw9JQfO63LzaPl4FD9+fO/QwLkSpGDcCAvNGOsYRDejLTthIo9e4y/Ej32gji9TS5RMkhzWbXTo+vL7j8Jj9rVmjaorEsLhSsp4ijAwyG8tP2yr4bFqizAIgvPr8qgXJlTUKE6DFRROPLgSqeXOr9H6UXrXMGgchMWNgwMeQgQsW7BF7FEd+2EVS996VwXID9HOhJD3QTaxVV4ZYRHNPCqQlyaP3tM0S2xEDldx/mfsXwaHXG/CnLZ0/b7yFUCExcJovP1cyNDwqkbmmnmN19NcR"
+  },
+  "web": {
+   "zip": "autopeli-0.1.1-web.zip",
+   "url": "https://games.1byte.fi/autopeli/"
   }
  }
 }
