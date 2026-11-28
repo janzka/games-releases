@@ -1,0 +1,29 @@
+{
+ "game": "kolmitaso-kaaos",
+ "title": "Kolmitaso Kaaos",
+ "version": "0.1.0",
+ "base": 1,
+ "fingerprint": "2a60ab585395d2a5",
+ "tag": "kolmitaso-kaaos-v0.1.0",
+ "released": "2026-11-28",
+ "page": "https://github.com/janzka/games-releases/releases/tag/kolmitaso-kaaos-v0.1.0",
+ "notes": {
+  "en": "First release."
+ },
+ "files": {
+  "macos": {
+   "full": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.0/kolmitaso-kaaos-0.1.0-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.0/kolmitaso-kaaos-0.1.0-macos.pck",
+   "sha256": "2786bc2882e7f80c3e5e3c946a1acf12749ffbfa6ac9ae2bbb2484344669256b",
+   "size": 107267580,
+   "signature": "esakZkP/Kkhl45E3S8BixXrWnZkCKzYoIP0VEh7zjYyhAxj7R2QZoCQ5nAqw0I1iVyh0Zji0qBcGy/FfE6j9gFBIl3MCNMmjhI4MA5p+SlOrjC/fJOeXKBhGwgWdRdHTDSLEXrjjEuPLtN9NFAZLKfAGMkl6fD6jXE1bibxzkW0jT2fiTQG/s1ywcO1cUshXPNT6/fyY/Smwove7vtsXAICpfi7XgV3VDmVCgzeTE6C5cgp5ps97r1A5OppNsMN2fDE47ara6qTrmUhJpmoKzqrTILEzQGhoLI24aSJda8q6tvYGexmjjLVtx3Qnfvl3N+tbzzWERYxXc/U4djR/VAMhxMZFrfwiqCotKwFxs2iu7oPb0Za9YetzMdarvteeJBtttH1Ff/lNhaIZatlw6pfcQ9AXL0lXXcp1twwdRVXzmbHnmeShQZAGa3RW4/8g3m70A+/y65mlWaDD+YuYSd4UjJpgC0WRMkDk2Z88pEnHglomXSrewqyzre6MfQEM"
+  },
+  "windows": {
+   "full": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.0/kolmitaso-kaaos-0.1.0-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.0/kolmitaso-kaaos-0.1.0-windows.pck",
+   "sha256": "2786bc2882e7f80c3e5e3c946a1acf12749ffbfa6ac9ae2bbb2484344669256b",
+   "size": 107267580,
+   "signature": "h3tDEpJiX0yYxsvoUm84VIIjTgrBWdeOTAYUH2yxN0cRkvw843UdwUGc10noPsokh+F8/7VDGd9H/TO6JOSMS3jI18bOIe+5U8RAUshScBUadap6Eq0zmZO0jHdcVDtvvLDblssOR1RrKSMkp7j2U6CmsLmBYpnUBbbHgiZlGyN6ztyYX1Ma9H6ABXYH9hqI2v4WrZn627LOgPLVcntbUz6vNBoIh8F9zX572/74Wz86Ubjd7+lMPWSX/QzX5vTGUIRYCNp2vHvEYhOkPUIDZ96o6ZynHw1NGlWVM0papQPcIPfbX3zkBL0yjh31U/9b5fIbmy8vbzfjkoCt1zwAxeZngryutwpu85Xg7Pgt45bDrUogzTaEIiAeYptdRe/nJQm0jsPZZKo44w+3pYiVESdbC2leIN7Mk+6MbED8NBP5vItGoUcJJzsC8Kku5ZLWhotBz2PFtAI6OeKTHLbPHRb+EcWDZFCO+Sr03PE9py3pVCH7mGKohDJDLaMf4jnb"
+  }
+ }
+}
