@@ -1,0 +1,33 @@
+{
+ "game": "sokkelo",
+ "title": "Sokkelo",
+ "version": "0.1.0",
+ "base": 1,
+ "fingerprint": "b108e8b6bfd1a50d",
+ "tag": "sokkelo-v0.1.0",
+ "released": "2026-11-28",
+ "page": "https://github.com/janzka/games-releases/releases/tag/sokkelo-v0.1.0",
+ "notes": {
+  "en": "First release."
+ },
+ "files": {
+  "macos": {
+   "full": "https://github.com/janzka/games-releases/releases/download/sokkelo-v0.1.0/sokkelo-0.1.0-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/sokkelo-v0.1.0/sokkelo-0.1.0-macos.pck",
+   "sha256": "a07befe71af3a7a23ce9b3766ab5be89d0f4d53035b07f5dbaf528d62b4aebed",
+   "size": 35367284,
+   "signature": "F0EVAnmZNukM1KgMj6Nk6UWjc9ex/5lO+n/dLDWqfJsWULPxkYwj/kfoWNS8wKjx6fKfdLB5yvDbPD8QehPAsICL5csrHsFHpx4+ok3V1Lj9whu7jDEKieuelNw+KfD1MQfX/nNELoqnt5ZiNEV389uCJXGWQVyqWQmMWN2Qf75mJZcvgQ8VH18cYWfxbwgKPyEyTL4+1qBWcQOanX6sV2AIQvPssLBMb48A+ZqiTwqABp1JpKCe0NF+4ZY2XtiBwJwCWxDsmRDCgYex4L4cN/ISAt3eXdPmMZU35VExL9wJ30MR5h77q8lkGwi87SnbLTvioB84OotjNDDBQQQq+O9YNfB3kxsXnvhmlehEMsfgEXhE8czrnqhm/Tdbc0D00oQG1VSowN6TPhVTRi0D6f3xFkdxFbxhXlW/5IkTUDKEuSR5Hzw2oA/f+EKVGYkB1QZqixTV22jnOTzRgY5TgbkmdWcRqpYUNK7AqUyH7lzQgRn30P0pGiLfSr9ZC5H3"
+  },
+  "windows": {
+   "full": "https://github.com/janzka/games-releases/releases/download/sokkelo-v0.1.0/sokkelo-0.1.0-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/sokkelo-v0.1.0/sokkelo-0.1.0-windows.pck",
+   "sha256": "a07befe71af3a7a23ce9b3766ab5be89d0f4d53035b07f5dbaf528d62b4aebed",
+   "size": 35367284,
+   "signature": "Mtl6G/MBIoh3AfyMu3KQ8XAw2v6z27PWGfUVN5vUG1NgbSsTnz3IKai985GlsLPMPDK7UYSyYzYZTDlo/leQ9iSEa/UU7vYSU645WEZwu6Lyatw4Y1vKCw2wH01ymH3oBpc/ZNdk6Ff9n4xhtRUSpzXzqWjUFkbDFhM6Mb2PFjvBCS07Qq/ncfYqfd4dpMpASJyL2ukYAwljeS92PeENHGoRg1mdcZ8RL9QYjcBGFM9GrrMkCVVcjsq2YYzSGIByHAGtW7agXk4MadXlZ3KkbYYWh5pNYE6kA2pmuAuFHh4wCPm7XlpWtXZRfM5MDHASFNOmxGgMCEXzMrmMfHl0PZqAAu/Z4emN+Xhum+dHBRdGyGvzuEOE0ocjcqNWcwHnlHa3VN/vPiL7axRiODnw7XAs3oFsVT0XeuNzqnQvK3o5b21ZZ6RhtsZJM3IOJLxCZWElsqlK12KMKKlrSdF0XkMsZitD4USuCp6ZklN7scZS7aX6hydHWeAN2TeZXddX"
+  },
+  "web": {
+   "zip": "sokkelo-0.1.0-web.zip",
+   "url": "https://games.1byte.fi/sokkelo/"
+  }
+ }
+}
