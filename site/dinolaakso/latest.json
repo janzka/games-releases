@@ -1,29 +1,33 @@
 {
  "game": "dinolaakso",
  "title": "Dinolaakso",
- "version": "0.1.0",
+ "version": "0.1.1",
  "base": 1,
  "fingerprint": "2bce4bdda151a47d",
- "tag": "dinolaakso-v0.1.0",
+ "tag": "dinolaakso-v0.1.1",
  "released": "2026-11-28",
- "page": "https://github.com/janzka/games-releases/releases/tag/dinolaakso-v0.1.0",
+ "page": "https://github.com/janzka/games-releases/releases/tag/dinolaakso-v0.1.1",
  "notes": {
-  "en": "First release."
+  "en": "Playable in the browser."
  },
  "files": {
   "macos": {
-   "full": "https://github.com/janzka/games-releases/releases/download/dinolaakso-v0.1.0/dinolaakso-0.1.0-macos.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/dinolaakso-v0.1.0/dinolaakso-0.1.0-macos.pck",
-   "sha256": "2ca4358b9b9227349b4ff11ab73c3bd0c9606a3f7172126b966b9ae529a2effa",
-   "size": 65210052,
-   "signature": "HTIIGUpucIMTv9DD8QaUfK4S0aAUPvXQeYGdfy0sN86ymT1LsVfPlh9076NNmwt6RkvXmROKG+uhbYa8Iab2hVondzuOa9aKBeC6/j+VFHjrrMdrO0ICIo29KzCBB5WrpC2wS+/BKYXF0qWSAad7QJ2S4K0Jo5HvTk12o8bXoEjKIemCi3qDMlL4uuGFPMyjYl8BgnMJ7Az3v9RLV98UunjlftuMKfnfO738MLN58z/u4tn5n0UO6Neo2j2rSwnH9NgyCaRCNFAjicVsT+H7TO/cMedBlbhA7/bFGiu/mW6hnoxgdOqYm21YYwg9jkVTKnTHaoegYAuHyBwU00g2ZMWfH/P0Lzvn+I/ocq/dsPVsaRj/WJ2eUQWTVzaReFn1IIGyUAuVf1WY3k9K4nIiEWueNtYLBC1cv7Vr93dpr7uF3YtgaRLTfqu5gjiojkbQEdf70nF0bWmSvGQsVa7g/uCF+DQTX2eNb6vDodUaTldDc3RP6ULgTluHwJLs5KDF"
+   "full": "https://github.com/janzka/games-releases/releases/download/dinolaakso-v0.1.1/dinolaakso-0.1.1-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/dinolaakso-v0.1.1/dinolaakso-0.1.1-macos.pck",
+   "sha256": "0246ab0a83db841c5ef94039fa086577db203e9323970a43bd72be3f9614ca88",
+   "size": 67247440,
+   "signature": "M+SgLOZaVfnJB+zCyboawv8psSjL1snHrn+KalbWOsgnjEdRS7rhB6kKz3ctnjNbdA1RhMgvZN7KKPtM8dpI6GI3/gCAF4VzvlTk187kwG3zjKRe2Cc/tId7G0ZBY4euy1WRw2JskpEfSJ+igGXP8xVjD4kqUjZLuXUoG4T1QIrAk3AyZSz2JJmB8HvYjzNeNViKxaQHLkgPPflOzh/3WNhRZoXl5ziGdIcqt4Wny0dOVYZFjeRVr+zuAKqMxJoQ8FJFkNA8dKq2nzV/G1/VSggYS07PnhGdO/OMewRId6RB0aGVRiy0fHCl97LsP6kpUkhbgaJ+y4a22lMNshPIdOfF/uYA5mJEGRiZllC5ww/3US0BrErPTqqprWYCS1l1kostJbO9Sinp9mqv401L9Q5zx/Ckiba90jCjNR0MtyvrcJH/sqnAkodFtajp/s/bpwfPHYH+7jgRrbpO9rC7UyCRtSfDAey/uzZ6sOAa3DwnXMnY7rpxOqY9uCoj/rJ9"
   },
   "windows": {
-   "full": "https://github.com/janzka/games-releases/releases/download/dinolaakso-v0.1.0/dinolaakso-0.1.0-windows.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/dinolaakso-v0.1.0/dinolaakso-0.1.0-windows.pck",
-   "sha256": "2ca4358b9b9227349b4ff11ab73c3bd0c9606a3f7172126b966b9ae529a2effa",
-   "size": 65210052,
-   "signature": "QbnIzD2IDwpCqEj3RmCvyA4yP6+viDOhtOhC3GUBRi6cM/25DyhMJoel2JGgsDCnmVwtRbzkk9Kgum2H7yJcCB+Cc4jzxqaNoCoQ2khX4JN02ja9tuGTgswk85NcsECTFCEBYuu2xILN6rbqKuJQ4BfWtwNJm4gd5dkB5gz+tGcinOOL8fSDZDLpmNRMyS4skZ8/9birJUE1h+bEZPknoq+35Ybbx7Vs/REA0+7W/LwQKyo/Jc+3PSnFYUGNOiCG892xvJ4Np8kGX32/YLON1k8O4I64T27dMBMmBQEkQ3Ir114wQ4NrVSHNeMiquJLcMjq90dggI0eKHiyS6/v30f9D2bn15w5Av5W6dHWVvyCNHtvOAWcfiuih/v/AJCO0ak/TAoQLUrlluXt9wL7GDmEU1or3Ud6EXiPkTt29bdqUTQbNZhFY7nuXN2zQOX77eOR3YsQJCHyZZ/nqUgFD61F92X59qIlZYvl9A5HsDcwUzI01Nqw8PxneyXvB6HQ8"
+   "full": "https://github.com/janzka/games-releases/releases/download/dinolaakso-v0.1.1/dinolaakso-0.1.1-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/dinolaakso-v0.1.1/dinolaakso-0.1.1-windows.pck",
+   "sha256": "365db7ad11ac6a408872142527d03a7e2126f4b50c59a39554c32838fb0fe11a",
+   "size": 65210116,
+   "signature": "nE39sb1pRMam4o7FvX37Jtjz+m+VZjzesW7LjdWRZk/zVrAlQe9gcpscHSPka4KUFGCoIb2wTHg8da8jieVOCno83A+pIkx9nKpKxhxqBNTraiSovypQoANB3bb7/CGwhBo48If7ewssmqq4SNfBRH2ISim5MWrwBRT2lGvWZqRq4tYj6sFu3EuiYhwHJ/tNSr3lyMuLT+OjXpL3ky9cgxs6i+8sLk003/AtZD4arEn1Z07KGaiVjpLtNrYA1BTU+WSD3KA4+RgDqSrgtIsc+cEuefQ94IcMhINW+tSyIaH//PY0/vBFC9HeO44lp1rZCiC49DGTzccadTPRi1LOSRklJY7esJrEzx/noIfvB8lzNzk2wuJjHjVjP847zG5ZH8+TSXB8HmWbewJYrdt0r7WltDQyw8x2sLDDIEC3/Eh7SgXQu2QDsh2r9CpDNYf8u1MwlTGMZInInqmgHK25nhxzRxFTAVt4+Qzad9Uwg3JMMRZjfqm7aBeM37njywuA"
+  },
+  "web": {
+   "zip": "dinolaakso-0.1.1-web.zip",
+   "url": "https://games.1byte.fi/dinolaakso/"
   }
  }
 }
