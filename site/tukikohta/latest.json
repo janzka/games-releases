@@ -1,29 +1,33 @@
 {
  "game": "tukikohta",
  "title": "Tukikohta",
- "version": "0.1.0",
+ "version": "0.1.1",
  "base": 1,
  "fingerprint": "ff0e9a494d5b625d",
- "tag": "tukikohta-v0.1.0",
+ "tag": "tukikohta-v0.1.1",
  "released": "2026-11-28",
- "page": "https://github.com/janzka/games-releases/releases/tag/tukikohta-v0.1.0",
+ "page": "https://github.com/janzka/games-releases/releases/tag/tukikohta-v0.1.1",
  "notes": {
-  "en": "First release."
+  "en": "Playable in the browser."
  },
  "files": {
   "macos": {
-   "full": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.0/tukikohta-0.1.0-macos.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.0/tukikohta-0.1.0-macos.pck",
-   "sha256": "a4de533201ab07e854ed3678baaa4f7b004b76572e9cbdd7bcac4f25c1308ee7",
-   "size": 20643456,
-   "signature": "Gws8S/VYD4vloeqybAtxyE7r8g81QHZ+N1fVrL4z1YK7TKi1RJBUxyk33SVTqVqxZZSA71nPbMvkui0lKBvsA4PJ4TcXNbHOu4x6kfozFt/sNxHWWqMnvPfRG5XU+5DSDozD6vINHdxHoMxJd6qyngbjFMtH1tSPUEyjkevt+DAjfOyOODG2a4iNtkm7pHMvzgOuiDHU8j4NZe5k6Qc8wMDFreqRLS8rJIRRqDbN3x9gqQvtd/6X4n6CzSdCJenXxrHLzmb3OIMyLXfAe+yu44v5eTxy5xdH8oLyjngLZkANyUrhAflmKD0BXFST05vzfnHT/gUrmmEqxESurBKWcFQYqxJlDcGTtJqy2dpr7QQAZlxJsyKXDHJXBw+DN81p4ymi4daf/zT3JDeKmr4OHaQbahNd2LaogKmhI2z21HLQLp6jDczrev63LmO/Xze0MPhGMY+Wm+88YtitqcCQR7tce5HvJjAubMdwu7rjoT8fsIf38lb5Lcgu9855u8b0"
+   "full": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.1/tukikohta-0.1.1-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.1/tukikohta-0.1.1-macos.pck",
+   "sha256": "a6364055c651a42dcd65dd5bb5bd0045003c3612f6600aada552009b57eb17cf",
+   "size": 20643648,
+   "signature": "qPsgT9ssvgzSeTUnaJmXv/hoQj6ifyKe7cjyGtPL+tLNPHpMUUAFhMrrmVPTR018QRJYWM6+Waug0eFLdo9obhjWQscM4diHqCbVuE6E1Gj0DfsGMd3y68snLowBehatZb4rprWkibm79BNs086CD9SQ8O3jzLqbeWCBOnOfghH6/ULTaKW7LfAXWRPzlUi/3HOSsshFzsIM4gT5PE/vfihInFgQKESC3eEF7dRJOd5+9QRF0zKmW08ZxBdAqY/4/b5LA1AizNDLx8ZVhqpZhdTQehCiCDAZsVvnh4ApnzrrO1RXVOkAW+rbNuFQgEWoudWfCmxRfu0y5FnTuvV0Wd4jfw0yANb2+JvHYMB2eBT9sRlM8mpLnPp1R7dbTX5lPz++4QMWiKjEO8VM7wtUGF79m3wawACPYtWesq1o9ybWela96onPI7hxpA5QMfmg4Jd1kPub3N0e7XcQ5IH/HKG1tUef2LAXRag2pZOcDyPzfYSbRcCjsoz8yhlvm4Bh"
   },
   "windows": {
-   "full": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.0/tukikohta-0.1.0-windows.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.0/tukikohta-0.1.0-windows.pck",
-   "sha256": "a4de533201ab07e854ed3678baaa4f7b004b76572e9cbdd7bcac4f25c1308ee7",
-   "size": 20643456,
-   "signature": "gNMYoXCk/QlgpXPtY+V5GHDSN3J7w63AX3/L6jIgYcH3sahw/SJAJ6NRVtnmPvGKcYD9MELT/Q8TJlHTgoSs7pv1Ib18r/E5mzQC0gWYK9rmNm8PYIfROZEBsYZt6lY7etvpD23CdNGJqe19i7+6+ABxBWBgie4ku12IVfsj737c0Py+x8ele5PVNSjM4rb5/YQxrn2zpO/ZZRu2gdTgq4HutEWEsPMp6XvmJkPRDXfWT8MzTE1qF1HyaWfgKJm+lAlFk5QiBNkqNa0q6cNsN5RuH7+SUj2dpBaDmwTxd8O949/knvbF7D0tzQhVsYp612eX4/xiKWU5pCv4bw1Kh0GYqz1YSui9ZvSUmyNN7eo1SjRgsXIfq9Jad66+Fll78CvltViUka1ALJH5stwi5rvJKYAKjqz2AwPn+6Jkypm+Hp9IJJEsN66wgI2qPn/GS/XiOeqKelsLPNX+ThYdwG4hxZ1iXee7ynYWP/nca/qRrDwh0LmL32abl7lEx54E"
+   "full": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.1/tukikohta-0.1.1-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.1/tukikohta-0.1.1-windows.pck",
+   "sha256": "a6364055c651a42dcd65dd5bb5bd0045003c3612f6600aada552009b57eb17cf",
+   "size": 20643648,
+   "signature": "IUPeN9N6+8GHPhT1WTYa1pgcYsaGmMhPBBTyvgpORyF+I3MbrL3HDZ/AIveUonbuUcXFkTlcQ8FNivY4ddXrIrlLdNmoXNXuL+dhuc9FGiNc+hIEbuxQj5spQyeMwp6WORQadXlQtjRiwXJRXW4Etge+si2oxh5YSE6lOdlBaVz/6YEZOhqhYr1w/EwDkBklFbtXqxVyfFDDngNDtLlRD9Mvm1FP4PniGElMN8O6c+tOAbTea0d6NjCiqY/6byJuVPj1RhsLLTb/I6KTlnWlBMuURJ4HN5eoT1RvD9a57l5n05b14aKpVvHkdnzej4va8oYbz6rvw3SbG8ltyxgTVNJvwY5IupKlS8RqUSi0WEZ/VfxrtJk4v+7O/Zd5FdBhCdK5wzLRbhcZfKdVOaB0tCXCIvYoYaj1Y41mr3MZRBSAm3Osr0wqD/hLm5kym+vFr7sTbykMtNGALy8dwUuzUKRCKfGkwXwapZtjo/U7R/eO3hYfHV20ujaUTdjCCIs4"
+  },
+  "web": {
+   "zip": "tukikohta-0.1.1-web.zip",
+   "url": "https://games.1byte.fi/tukikohta/"
   }
  }
 }
