@@ -1,29 +1,33 @@
 {
  "game": "kaivospommittajat",
  "title": "Kaivospommittajat",
- "version": "0.1.0",
- "base": 1,
- "fingerprint": "706072e5fd5e2baf",
- "tag": "kaivospommittajat-v0.1.0",
+ "version": "0.1.1",
+ "base": 2,
+ "fingerprint": "0924a2a8090f753c",
+ "tag": "kaivospommittajat-v0.1.1",
  "released": "2026-11-28",
- "page": "https://github.com/janzka/games-releases/releases/tag/kaivospommittajat-v0.1.0",
+ "page": "https://github.com/janzka/games-releases/releases/tag/kaivospommittajat-v0.1.1",
  "notes": {
-  "en": "First release."
+  "en": "Playable in the browser."
  },
  "files": {
   "macos": {
-   "full": "https://github.com/janzka/games-releases/releases/download/kaivospommittajat-v0.1.0/kaivospommittajat-0.1.0-macos.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/kaivospommittajat-v0.1.0/kaivospommittajat-0.1.0-macos.pck",
-   "sha256": "04b2584d6fa68cb774b928f2da7b6db2eada75ae504a23be144c2f6258b9d4ad",
-   "size": 277579820,
-   "signature": "BTT+ciDa16xbSxFo+ZxIsmbYgNW/EaUDODuHIU2PWae+N3fntPax5VRJoaMO7wFCtFHN0zdZeFoJft866w5jotNi3j2A7sp0n2Mta64BKDUzkFTEZuhJNHy2vo8vGM67nsG8Y9IyJKUPF7sikpFDnaYjOSA47fRkjjnXjn1pGt09HGbEVD3zNWbJjRXEoP9Q/wcsHSKmomFZYRdNxvM8jMSa/PcRpfB7x5yMOn0Yv7tY7Oy7P/5QTtCQokFtrATK6kgZpZB32sv8uJcpOjflc1B6FnpoTgON/A3LLibxcg6jBO66IsIHSEoMEiOcRvEGAAQmGVBuXnTbEzeRwfxWTOm0kiPNEQHlbMgbgWNvXM2OJtodce2bWsE/fPLZ4WiUBsFOT1MLHTHXXpDQptPyQ+AOUXI4t1iE23aiBraeiu5x0HPZHv3xJiQcHihkJeMDjjAqsqdEskHxcd6GzDWFYToY7l12IImjI2/n+RutjVJw6q+Ts6zAyJIc17In1CXn"
+   "full": "https://github.com/janzka/games-releases/releases/download/kaivospommittajat-v0.1.1/kaivospommittajat-0.1.1-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/kaivospommittajat-v0.1.1/kaivospommittajat-0.1.1-macos.pck",
+   "sha256": "0d71674502a54cd132423852fc0efd3efc885c3a4818fee59f2cc646be5b5c4b",
+   "size": 279617224,
+   "signature": "LmWOpz4O40VP4VQa+sxKtH1WYLkbzrvUE5XI2Ldb6+oF6FP1HjVOJaWHVY/ycBKAr2ADkmLP5379WP5AIjsdpM/Yu6KiGMma7KgQqKbQxwaoER4He8Mo8U6jTfnyFa5TV7pWpOwh2u923roDN7nYiw3tQLYGlHI8S83XGUvXi6x216GDqxYT7fyIibOfQTq92LXar7JVGYul7ftjsoUhgWsL9EWlfS/ElNFEEGzEP7P5EdB4L1jVG9UOOC0pp5jycGsQ7c8dqjyZVCoPQc1E68YdT5+KARDxRMLPLuetB0zsbhrNgYH0zOybMO24t8Rn+MYqmhTLCsI5aM+9cX9/EPgCE/YxVNMF815NV9kl3vYb66LxYkCSgi1+zsOFcqUY8LNQqYWp3S/cHV0AxDgi26hOfk5dyOhbBhM1w8SQuoPooHE9C6/LppYTyGwGPIiSdUQBVCCGyO54hseGKXtAPHe1AwM6BtcAaS29UYNV8pxdFWmDYPKfD7nO4IPvY2a7"
   },
   "windows": {
-   "full": "https://github.com/janzka/games-releases/releases/download/kaivospommittajat-v0.1.0/kaivospommittajat-0.1.0-windows.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/kaivospommittajat-v0.1.0/kaivospommittajat-0.1.0-windows.pck",
-   "sha256": "04b2584d6fa68cb774b928f2da7b6db2eada75ae504a23be144c2f6258b9d4ad",
-   "size": 277579820,
-   "signature": "JSnYQaOs9R+8bcr84ocKlGUKWc1uf5QwBqrfKN5SEMYJ2BIObqpd3il67GFS65TyjPV4TyljMGJ7GBDXQCHvkoB3VghqUfevSkqWHPU8ZEnRG+RlSAoGAO1Z/tZNWp7bmZQDcnsPZnPsNgcJNCj6q7wsYRpgcmJwczrliK26bLmxqvZmol7Qmr6NnbCHm4oJJGnpQ47Kax4izomyw/P05xA7OQIUzhm3mhy99H2sWBxiyLXExacYM6ETvMfxZwJBWG46heB3bAfawXVB6FQMLP0DoPK2Rw+doDennC5hZq9FYPzo1TPYSrY1kKPVqJriuJQ+6Jy1DE6Ba6uU8jIyDTWzwrPBg2BfEO4go84xg5Wwtq4j6YvU1JqtSIVXfPEyfdUv/m7jS8I0qa98MCbGsIKyzw0qIef/DLU8njhrYO6UlUxfvO7KV980HP08ge/6LPguOFvrSsLHc9GOg1eujZ5zKozC+k2GrdsIbb6NKEW/xcDenC7nq2xHAL+YLepv"
+   "full": "https://github.com/janzka/games-releases/releases/download/kaivospommittajat-v0.1.1/kaivospommittajat-0.1.1-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/kaivospommittajat-v0.1.1/kaivospommittajat-0.1.1-windows.pck",
+   "sha256": "7e1e3dd3d1564c92e6a225fa45a0e549770bbca18beee1d0aef4658ae455a7b2",
+   "size": 277579900,
+   "signature": "LLdkl/KWexVPANrw5thp+NaJJ/ecBvuHP/RrZNnReINNJnjV+y/YZbOuEZqca+Tg0vDou59keWt4EtnFyEMCjEsuRiBHoZ9bWLTtweI88p/Kd6uxjtUEWAhMda2fyDYiiinfw1067x7fydkNxD+VfOulAoIsWMsR6npHD3IFrFeM4UwQwiRC+9KsAsirrYQzfVG65jmLVUmJ3C81nu1B7lnSTSMoeTKNfqoW4BJhJJKHRVlOydBTpk0V2cXjaA9STMG5K/Td0esavCn4hYuBhhcykuEuiXt/GkDrTgwxkvZYHvn8idXLfNVgAPYaDNnpu1SeaxkFzUdy0XTR6ZaVklO8YMpaEF/wjYi9Oy12J/lgihGbYaHqxQSoq03WKlWdbJKQwlxMKSOkmQEHR0Q+4qjD1qAAog72LnUTWhHzu7WbWIABziunwkNe+eB0wXLkNmGbnueTHCXd3BJdKv2Q5R+BrM4xr5B0OyugIXTsFAEpuJKHhbMaYgpOJ080Loro"
+  },
+  "web": {
+   "zip": "kaivospommittajat-0.1.1-web.zip",
+   "url": "https://games.1byte.fi/kaivospommittajat/"
   }
  }
 }
