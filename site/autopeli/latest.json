@@ -1,0 +1,29 @@
+{
+ "game": "autopeli",
+ "title": "Autopeli",
+ "version": "0.1.0",
+ "base": 1,
+ "fingerprint": "115cb62d2250aac6",
+ "tag": "autopeli-v0.1.0",
+ "released": "2026-11-28",
+ "page": "https://github.com/janzka/games-releases/releases/tag/autopeli-v0.1.0",
+ "notes": {
+  "en": "First release."
+ },
+ "files": {
+  "macos": {
+   "full": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.0/autopeli-0.1.0-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.0/autopeli-0.1.0-macos.pck",
+   "sha256": "b33ce5c1f97b77d0c578c2e80f8104f58d0841be229d5de68b3fcbbbb3117f81",
+   "size": 273843668,
+   "signature": "aOkVFb40LBCf9V4Rvy7wAXLYbfXRqK2KDYAs2uavhyTVBL+r6KUvoF8nYCWaMu2GBFB1ECp+jqTowZaojSrLTCTMwVRMF7PoVvM1hl9adJ4ySBmuDKap+p0xIWBUlxMgpx1JGSMzR7M2vJKkXXJdYfFzO0QwQBIihDNg9NJVOLmrCAXTXIUkkgL0C8zHkdXFZtkKFoHZErEx53hPS77RbCybzsN5f/Jftgwf9zgoHMGdAuhy9b4ms3qJYaT2msK8NcmLxiVDH1YD4ERmbTTAK2ZaWX3wVArqeBxNZkqimMh+jl1K895z/i/cS+R7T2GG0DdqBJRrnj1Q7RgM/CRXd54lNeei+tuUJL0i1DHFU6lyS35qZs/7wYWPD0upEfj15V5jDWBBmcUs2RRhMbYcmRGCDloAm8M25qqsMYMOmC3wuPNWoTYEoNN9UwNtM7W+/VvVjx5Yv0a1GNAp/xsSsKYgjX+jp6IUyBye23xKG1tJTBUulMHG1YpkT01XOwLi"
+  },
+  "windows": {
+   "full": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.0/autopeli-0.1.0-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/autopeli-v0.1.0/autopeli-0.1.0-windows.pck",
+   "sha256": "b33ce5c1f97b77d0c578c2e80f8104f58d0841be229d5de68b3fcbbbb3117f81",
+   "size": 273843668,
+   "signature": "mJAlrV55R6kUdoAYBl1z7a32+UC3vG3tSQlo8vBpgxavy3HUDg9f1hXhf6j5USpTgdKINTfDfeyrFuUy6ok2ms2tV7oBDccIoYWXvBOD1IILXmi8mYAHyK2OJZ803Qakbr41PNDgArX47vb18alt4IVMQMoeOiikMriJyvCeRCHpvb05pQq673l72c7CcUBsODJxCoov1bTWjE+uF2tgdl7Cz4qpxtwZXdB0FZ2IW3L4pAVR/WdlHBRxz4Z5aNubhZIQK11llXexHoIh1x9pgn7MivnMxRMM5IMjk5qoq6oxbbk13bgxstyTBrqFesLqpqDW4mSrT4zuNKSLWts08/f35c6pMHh90GAoG3pJuGzO2vZERgMRKTKysrNjoKCI+mKyQPlFuaIndBYvtS0KcrTS3UhGejk2dvTCvOs6UFzz4ABTPtqXPbxwVmdLfodppgw86n9ETwpVg6Tarh8qdmMNYruLYGMIIlE9B6T3CGZEHfk4h1Mq5zOOSJmUutpR"
+  }
+ }
+}
