@@ -1,0 +1,29 @@
+{
+ "game": "sekamelska",
+ "title": "Sekamelska",
+ "version": "0.1.0",
+ "base": 1,
+ "fingerprint": "8f6356d04ed0602b",
+ "tag": "sekamelska-v0.1.0",
+ "released": "2026-11-28",
+ "page": "https://github.com/janzka/games-releases/releases/tag/sekamelska-v0.1.0",
+ "notes": {
+  "en": "First release."
+ },
+ "files": {
+  "macos": {
+   "full": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.0/sekamelska-0.1.0-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.0/sekamelska-0.1.0-macos.pck",
+   "sha256": "47c0da3e113f32f1d11db4b2dd5b82f1c4af08d47c258e14a9411391e042bf9d",
+   "size": 21134416,
+   "signature": "U69qFiE94oxt/xLs3keolWlnr9bHk7lLjG2n8IbrqIloTARluwOXAtOzRVISk8XM6pxcrNDX8X6Jl8d1WpU9sw1ASjaxxh9pDaHyncW1Xsjvzaizc7HAFAQZ3causgBwNODsvFRSafN55xvPkh4YWBZUhNtvpvsFDqQqx8F5U2Ew4fvSeMVT0rrBFulFpAt0prFup52MYWtLlW64ANR0q0sn4UBUO0xNdF6dwKPyrAYsu3oeCt9i8haNSy9u2WxYxIpCRkH8AYTeqVNMreipdESyfO/1vhlZPpfsGsGCzf2Y6iRZbbyXjukIqOcVNK7gGHavd7sq2lb173c7nMaQ/k6DkQ/D3T+EAJJrXikjN6GdtpNDxEfABkLMv/iHTIHGfXj+cIU7+RCp6U59k/jAFdDvi5Lnmlp4jDo9i7AWODl+bX954ES513IDA9dsTnAPOixeVs+BQ7Y6ZNENAXKF3wvHrTcpwwauM0Rep4G7LPYsVJN/8qgjmA55hYJgLB6t"
+  },
+  "windows": {
+   "full": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.0/sekamelska-0.1.0-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.0/sekamelska-0.1.0-windows.pck",
+   "sha256": "47c0da3e113f32f1d11db4b2dd5b82f1c4af08d47c258e14a9411391e042bf9d",
+   "size": 21134416,
+   "signature": "hJ+gPGj2He9wa3A7mzSDyWDcLwodRGmZ+Soh0p/wd1AkzGMnMrgws4fWNM2llKqoU6U9k/2PHVJgjBCQXCpfvqZx9/3RPaOGsUkK4xfJyf6oxDJrasLvLkj95aCDFb5jBnChXPzrpncBwRBPeAbFgeXpiHxgjPG5lgbPdr1ZFJNF7z6MdWNbI/3qwsZ1BT0mDKzpQcqQSBUDCM+mezAToT0DFfKv1rrQ/+gPyl9CywqrQOjIWiVrsCAaLZc9kMeFnVCp4Rb4FY/3V6qHugZOWBfioo0A984WHQXLC5jbBFyotgQz7nowrlvD+GHtjzqiUxNkHMAcPEXyHARyAJV89y7CJz6DR2DUhmusvDo7hmHAJM+YQ9uNPzMP6CUZ9R1lwqInyYRc+gX4KWnXXfVubM42/9dmpHJGY/Tk/tx+viaD1qtzMuY+PRWYuiOWeaH0ooghUio5QBWokLIHabKOM3qdl3iXRTv2tMomkZk0ag2MKPPvAk7BO2Ozfx1c8F2O"
+  }
+ }
+}
