@@ -1,29 +1,33 @@
 {
  "game": "sekamelska",
  "title": "Sekamelska",
- "version": "0.1.0",
+ "version": "0.1.1",
  "base": 1,
  "fingerprint": "8f6356d04ed0602b",
- "tag": "sekamelska-v0.1.0",
+ "tag": "sekamelska-v0.1.1",
  "released": "2026-11-28",
- "page": "https://github.com/janzka/games-releases/releases/tag/sekamelska-v0.1.0",
+ "page": "https://github.com/janzka/games-releases/releases/tag/sekamelska-v0.1.1",
  "notes": {
-  "en": "First release."
+  "en": "Playable in the browser."
  },
  "files": {
   "macos": {
-   "full": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.0/sekamelska-0.1.0-macos.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.0/sekamelska-0.1.0-macos.pck",
-   "sha256": "47c0da3e113f32f1d11db4b2dd5b82f1c4af08d47c258e14a9411391e042bf9d",
-   "size": 21134416,
-   "signature": "U69qFiE94oxt/xLs3keolWlnr9bHk7lLjG2n8IbrqIloTARluwOXAtOzRVISk8XM6pxcrNDX8X6Jl8d1WpU9sw1ASjaxxh9pDaHyncW1Xsjvzaizc7HAFAQZ3causgBwNODsvFRSafN55xvPkh4YWBZUhNtvpvsFDqQqx8F5U2Ew4fvSeMVT0rrBFulFpAt0prFup52MYWtLlW64ANR0q0sn4UBUO0xNdF6dwKPyrAYsu3oeCt9i8haNSy9u2WxYxIpCRkH8AYTeqVNMreipdESyfO/1vhlZPpfsGsGCzf2Y6iRZbbyXjukIqOcVNK7gGHavd7sq2lb173c7nMaQ/k6DkQ/D3T+EAJJrXikjN6GdtpNDxEfABkLMv/iHTIHGfXj+cIU7+RCp6U59k/jAFdDvi5Lnmlp4jDo9i7AWODl+bX954ES513IDA9dsTnAPOixeVs+BQ7Y6ZNENAXKF3wvHrTcpwwauM0Rep4G7LPYsVJN/8qgjmA55hYJgLB6t"
+   "full": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.1/sekamelska-0.1.1-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.1/sekamelska-0.1.1-macos.pck",
+   "sha256": "5608e23c6753e7ad8921b5b59cc9587116bdeed62c3cfe095af4d8ebbeb2ff34",
+   "size": 21139808,
+   "signature": "MlAzGYCMxojN1XcOlWR25mE8XK2GoWxR6Ddg8oEjok22j3JjoXFwFTO4ccc8yN7/2rbQzoZ7z85mKxvhkVAzqm4xen/indlfpAMYgiUxWmDKGZBQIMugKf+xeLJp1plSpNj/iVO/iNsbUxjH0qQI7iDpehSRlDwSjEgzCTi3Q410N5fVEmP5Pl/UQulw/JoFrfT9bmT/MhXC8Lft6YNF02f29AcGw7+o3aUYmmXBDjoDbBSWFF/iqf56aCXK8ZYNqEtZIInXVhL2zFKwdW2xCCcW2VMBHv3ahLjTtjDaTkxJRiQNaB3t/yozHststgJJQlLsLnoQCPv5L9J5xTqRWws25fi1Khq7ZrlgIMx4psvWjnex56FmbtMbLpbWGQv7eRRXYIUdvR/1szMCtNP+YItmVMUCjviWWheZ5k/TmwPcjnSE7GHKGwaq/3atoRyFJwBmSn+MwUXjvGlvcxXjjlQ7NjnnUI2fWdjVnP7Yib1JoQTXc13zp3UT0tKhsTbi"
   },
   "windows": {
-   "full": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.0/sekamelska-0.1.0-windows.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.0/sekamelska-0.1.0-windows.pck",
-   "sha256": "47c0da3e113f32f1d11db4b2dd5b82f1c4af08d47c258e14a9411391e042bf9d",
-   "size": 21134416,
-   "signature": "hJ+gPGj2He9wa3A7mzSDyWDcLwodRGmZ+Soh0p/wd1AkzGMnMrgws4fWNM2llKqoU6U9k/2PHVJgjBCQXCpfvqZx9/3RPaOGsUkK4xfJyf6oxDJrasLvLkj95aCDFb5jBnChXPzrpncBwRBPeAbFgeXpiHxgjPG5lgbPdr1ZFJNF7z6MdWNbI/3qwsZ1BT0mDKzpQcqQSBUDCM+mezAToT0DFfKv1rrQ/+gPyl9CywqrQOjIWiVrsCAaLZc9kMeFnVCp4Rb4FY/3V6qHugZOWBfioo0A984WHQXLC5jbBFyotgQz7nowrlvD+GHtjzqiUxNkHMAcPEXyHARyAJV89y7CJz6DR2DUhmusvDo7hmHAJM+YQ9uNPzMP6CUZ9R1lwqInyYRc+gX4KWnXXfVubM42/9dmpHJGY/Tk/tx+viaD1qtzMuY+PRWYuiOWeaH0ooghUio5QBWokLIHabKOM3qdl3iXRTv2tMomkZk0ag2MKPPvAk7BO2Ozfx1c8F2O"
+   "full": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.1/sekamelska-0.1.1-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/sekamelska-v0.1.1/sekamelska-0.1.1-windows.pck",
+   "sha256": "5608e23c6753e7ad8921b5b59cc9587116bdeed62c3cfe095af4d8ebbeb2ff34",
+   "size": 21139808,
+   "signature": "eLCwYC2FCibNh3WNzOMSSRZ8bUWs8asObeiDETg2GHOcVb12soW2uQQwHNcad3vlgvuXwFtHNQEwyh0ZD33glYCC7Fw/kRt5T21QkO9GNyk7Kbp7O1a+dCClnvx2/BSXxjvkJfhWxcVEKbWlLH4nXgPxWYZ0iGrI+X+esXfEgGo/bjIS21HZFZkq0IGgxm3nQvxdRT2nfJi654PlTJSv+uq/Fv3ZgNJuBkVgsG0hlpmBdi99yhMLQAWJoajJkOURLi2BxUWylEiXhYmTUC7aurHD/1bG5Aki7YojclY5pJlpQOcZjsklUDhAu/AJ2sT1xAs5Dmt04iTm/oPH8aFSMskk/7fN2Bb94AFfg2XfUUPeCapBfgsad7WZ3ZpamCz3cmvJdGrxjr0jAFmdkGRQUiAL6mMkyZDw/AdqhIzIusofkXs4i/cpDVcbfwBE5LbrtGis8CmoL7JWA5dNUXnV06FVDS6zpfokTcSqNf5vAUX5OrbnRnnsMh9gwcm/jWZx"
+  },
+  "web": {
+   "zip": "sekamelska-0.1.1-web.zip",
+   "url": "https://games.1byte.fi/sekamelska/"
   }
  }
 }
