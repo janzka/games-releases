@@ -1,29 +1,33 @@
 {
  "game": "kolmitaso-kaaos",
  "title": "Kolmitaso Kaaos",
- "version": "0.1.0",
+ "version": "0.1.1",
  "base": 1,
  "fingerprint": "2a60ab585395d2a5",
- "tag": "kolmitaso-kaaos-v0.1.0",
+ "tag": "kolmitaso-kaaos-v0.1.1",
  "released": "2026-11-28",
- "page": "https://github.com/janzka/games-releases/releases/tag/kolmitaso-kaaos-v0.1.0",
+ "page": "https://github.com/janzka/games-releases/releases/tag/kolmitaso-kaaos-v0.1.1",
  "notes": {
-  "en": "First release."
+  "en": "Playable in the browser, and online from it."
  },
  "files": {
   "macos": {
-   "full": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.0/kolmitaso-kaaos-0.1.0-macos.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.0/kolmitaso-kaaos-0.1.0-macos.pck",
-   "sha256": "2786bc2882e7f80c3e5e3c946a1acf12749ffbfa6ac9ae2bbb2484344669256b",
-   "size": 107267580,
-   "signature": "esakZkP/Kkhl45E3S8BixXrWnZkCKzYoIP0VEh7zjYyhAxj7R2QZoCQ5nAqw0I1iVyh0Zji0qBcGy/FfE6j9gFBIl3MCNMmjhI4MA5p+SlOrjC/fJOeXKBhGwgWdRdHTDSLEXrjjEuPLtN9NFAZLKfAGMkl6fD6jXE1bibxzkW0jT2fiTQG/s1ywcO1cUshXPNT6/fyY/Smwove7vtsXAICpfi7XgV3VDmVCgzeTE6C5cgp5ps97r1A5OppNsMN2fDE47ara6qTrmUhJpmoKzqrTILEzQGhoLI24aSJda8q6tvYGexmjjLVtx3Qnfvl3N+tbzzWERYxXc/U4djR/VAMhxMZFrfwiqCotKwFxs2iu7oPb0Za9YetzMdarvteeJBtttH1Ff/lNhaIZatlw6pfcQ9AXL0lXXcp1twwdRVXzmbHnmeShQZAGa3RW4/8g3m70A+/y65mlWaDD+YuYSd4UjJpgC0WRMkDk2Z88pEnHglomXSrewqyzre6MfQEM"
+   "full": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.1/kolmitaso-kaaos-0.1.1-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.1/kolmitaso-kaaos-0.1.1-macos.pck",
+   "sha256": "cc97a652a13469f3c6ae899680bf980b48f41d978ea460650819e0adb127e1a3",
+   "size": 107267916,
+   "signature": "qXEkGmP175Ags7KuBzet2Memqv4VoPKTXRZdRNXvz3eM5d4DJCnk3YTQvIakqOc9dKn35BRRce6EqI9zWyrJ78+C2RbhUkDPkCQ5ta7SVgu/g6x9eOIYU1l8gFX4TRY4sObg6hWOWUNWbCR1c37TRG6zim0x5cT7JTKXtKnwPlKwG5R3oIT0Ydu3TBEfN9sfJUozU/v/l6KJs1SkAWa2ziPKa0shyw+uYBF4+3XBOEoofb3gFv6s9aCStzDF+PyNKtwLIXsd3l1KzGJhNAt1ZfGOybt3faeDg5facQL9lzb56H9dMccPmUSiKBIFHwJVViBt1YwjZVc/uPGWSMrPV8KQRqDbI9GsjcfVcHOu889UT62gYBuuQcu8oywgiAsWitmOWi3zKYRKKlgvODkk+BnV3g3eUVPL5L+Q6wagwyMlA9L+Zn11bhxtTRyzDU6KGKSJBzxVEDLaiDqNOoY6+jLvXlABKmhwTz5b7oZdfOd6W4hzh+gBIP/MPrFdxHMr"
   },
   "windows": {
-   "full": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.0/kolmitaso-kaaos-0.1.0-windows.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.0/kolmitaso-kaaos-0.1.0-windows.pck",
-   "sha256": "2786bc2882e7f80c3e5e3c946a1acf12749ffbfa6ac9ae2bbb2484344669256b",
-   "size": 107267580,
-   "signature": "h3tDEpJiX0yYxsvoUm84VIIjTgrBWdeOTAYUH2yxN0cRkvw843UdwUGc10noPsokh+F8/7VDGd9H/TO6JOSMS3jI18bOIe+5U8RAUshScBUadap6Eq0zmZO0jHdcVDtvvLDblssOR1RrKSMkp7j2U6CmsLmBYpnUBbbHgiZlGyN6ztyYX1Ma9H6ABXYH9hqI2v4WrZn627LOgPLVcntbUz6vNBoIh8F9zX572/74Wz86Ubjd7+lMPWSX/QzX5vTGUIRYCNp2vHvEYhOkPUIDZ96o6ZynHw1NGlWVM0papQPcIPfbX3zkBL0yjh31U/9b5fIbmy8vbzfjkoCt1zwAxeZngryutwpu85Xg7Pgt45bDrUogzTaEIiAeYptdRe/nJQm0jsPZZKo44w+3pYiVESdbC2leIN7Mk+6MbED8NBP5vItGoUcJJzsC8Kku5ZLWhotBz2PFtAI6OeKTHLbPHRb+EcWDZFCO+Sr03PE9py3pVCH7mGKohDJDLaMf4jnb"
+   "full": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.1/kolmitaso-kaaos-0.1.1-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/kolmitaso-kaaos-v0.1.1/kolmitaso-kaaos-0.1.1-windows.pck",
+   "sha256": "cc97a652a13469f3c6ae899680bf980b48f41d978ea460650819e0adb127e1a3",
+   "size": 107267916,
+   "signature": "i3GqY38SFw3fnBXTyWwJ5Ur7wRfmx/rYtXdF2Ig8oqnm1BGcMMw/aKDV22UVPjR9xWf38Iuq8FY2bINDmdT6aoMYROe39ps6KEo372zuw6m1I2SmkpMKzW1OWrkvN+Nmn+4KSXt3XVcBAYDq4MuGQkQ2uAAHJtK7TrL4Mx3fT495xIpuG9UdBtqc0i9tqb55soZRtCpdejiAr4SLppBLl3XpfakHC8HgXo3TTCopQZzpVNnQqvusKwGvylPAL5+Dqc7eiLVzke+beNLxnWW0hzjcm03xkHfziNJxgaGlHp5PJy8GrMdGkNNmRYCDLuHUJdwdj+sTQs6Rqjb+Go1AgTdytjgnQ/lXOHJY2WN09oX22ivIQOwX/UTwNpE9X/02REQMpdXS/UOzBz6yvbAQIfgu3ImDja3gXESCYPJgM3PUx4e2acgXCqVjHNORyXY0Oejvlpf94CZdU0Ljl5w6YiPdmAWHbBOB+ZaFrTtHl7nLj3BVCeMGwNYg7MzcGfqC"
+  },
+  "web": {
+   "zip": "kolmitaso-kaaos-0.1.1-web.zip",
+   "url": "https://games.1byte.fi/kolmitaso-kaaos/"
   }
  }
 }
