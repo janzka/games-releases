@@ -1,0 +1,29 @@
+{
+ "game": "tukikohta",
+ "title": "Tukikohta",
+ "version": "0.1.0",
+ "base": 1,
+ "fingerprint": "ff0e9a494d5b625d",
+ "tag": "tukikohta-v0.1.0",
+ "released": "2026-11-28",
+ "page": "https://github.com/janzka/games-releases/releases/tag/tukikohta-v0.1.0",
+ "notes": {
+  "en": "First release."
+ },
+ "files": {
+  "macos": {
+   "full": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.0/tukikohta-0.1.0-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.0/tukikohta-0.1.0-macos.pck",
+   "sha256": "a4de533201ab07e854ed3678baaa4f7b004b76572e9cbdd7bcac4f25c1308ee7",
+   "size": 20643456,
+   "signature": "Gws8S/VYD4vloeqybAtxyE7r8g81QHZ+N1fVrL4z1YK7TKi1RJBUxyk33SVTqVqxZZSA71nPbMvkui0lKBvsA4PJ4TcXNbHOu4x6kfozFt/sNxHWWqMnvPfRG5XU+5DSDozD6vINHdxHoMxJd6qyngbjFMtH1tSPUEyjkevt+DAjfOyOODG2a4iNtkm7pHMvzgOuiDHU8j4NZe5k6Qc8wMDFreqRLS8rJIRRqDbN3x9gqQvtd/6X4n6CzSdCJenXxrHLzmb3OIMyLXfAe+yu44v5eTxy5xdH8oLyjngLZkANyUrhAflmKD0BXFST05vzfnHT/gUrmmEqxESurBKWcFQYqxJlDcGTtJqy2dpr7QQAZlxJsyKXDHJXBw+DN81p4ymi4daf/zT3JDeKmr4OHaQbahNd2LaogKmhI2z21HLQLp6jDczrev63LmO/Xze0MPhGMY+Wm+88YtitqcCQR7tce5HvJjAubMdwu7rjoT8fsIf38lb5Lcgu9855u8b0"
+  },
+  "windows": {
+   "full": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.0/tukikohta-0.1.0-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/tukikohta-v0.1.0/tukikohta-0.1.0-windows.pck",
+   "sha256": "a4de533201ab07e854ed3678baaa4f7b004b76572e9cbdd7bcac4f25c1308ee7",
+   "size": 20643456,
+   "signature": "gNMYoXCk/QlgpXPtY+V5GHDSN3J7w63AX3/L6jIgYcH3sahw/SJAJ6NRVtnmPvGKcYD9MELT/Q8TJlHTgoSs7pv1Ib18r/E5mzQC0gWYK9rmNm8PYIfROZEBsYZt6lY7etvpD23CdNGJqe19i7+6+ABxBWBgie4ku12IVfsj737c0Py+x8ele5PVNSjM4rb5/YQxrn2zpO/ZZRu2gdTgq4HutEWEsPMp6XvmJkPRDXfWT8MzTE1qF1HyaWfgKJm+lAlFk5QiBNkqNa0q6cNsN5RuH7+SUj2dpBaDmwTxd8O949/knvbF7D0tzQhVsYp612eX4/xiKWU5pCv4bw1Kh0GYqz1YSui9ZvSUmyNN7eo1SjRgsXIfq9Jad66+Fll78CvltViUka1ALJH5stwi5rvJKYAKjqz2AwPn+6Jkypm+Hp9IJJEsN66wgI2qPn/GS/XiOeqKelsLPNX+ThYdwG4hxZ1iXee7ynYWP/nca/qRrDwh0LmL32abl7lEx54E"
+  }
+ }
+}
