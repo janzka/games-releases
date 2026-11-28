@@ -1,29 +1,33 @@
 {
  "game": "mahina",
  "title": "M\u00e4hin\u00e4",
- "version": "0.1.0",
- "base": 1,
- "fingerprint": "2042f31bb68a4d43",
- "tag": "mahina-v0.1.0",
+ "version": "0.1.1",
+ "base": 2,
+ "fingerprint": "b1bdbae0b31ad3b4",
+ "tag": "mahina-v0.1.1",
  "released": "2026-11-28",
- "page": "https://github.com/janzka/games-releases/releases/tag/mahina-v0.1.0",
+ "page": "https://github.com/janzka/games-releases/releases/tag/mahina-v0.1.1",
  "notes": {
-  "en": "First release."
+  "en": "Playable in the browser."
  },
  "files": {
   "macos": {
-   "full": "https://github.com/janzka/games-releases/releases/download/mahina-v0.1.0/mahina-0.1.0-macos.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/mahina-v0.1.0/mahina-0.1.0-macos.pck",
-   "sha256": "e9ef05cc27e90b194ab3fdcc2d60c4a4fd3b4b1c5b91f41a3f57ff1f1785460e",
-   "size": 15724436,
-   "signature": "bJoUSOW1WPt0DfZH3BYu5leF4XB40U9WDmBqisYvoQDnqYzKD4OOUxO2YoXRAWeM1u9VAPTYk21iz9le0rxAGmVx1zTd2XvDupm5h1gfJT5hK+TfUUVXO2A3ltZvQx6D46jm4f8DCNN4N6I5bjh7ux2Vs0SOORVNF6jIRm3Ft4Yn/Exet9SSpz0qwTWpxK/dbFKl1az5GUVo6Nb3g4LznI7qekKAcvuvXUmYQl+4wuEJKtHsBcDF77qitN1iVJUJ66ql9zqPCRo2XpC9P3eOabl0sX0fXANyDm6hAtfAm9h1WW0ZjHwaPMst4ke9qoX3p2EyudVpEU3zFdIctWCl5miYy6ZOX+Ifb3PMsyGFq9nZVCn8KMbPpxS1r0g4llpAL/KitvFIDBWYn/BffXI8ejKHO3k8EDD4v6omc62V5P5Mtgz3w+KiTbfLBJOcuWla36pSsU8WkH8LkaX2UlH7l41L2cdd7bOX9nlUXvqihqRJPdDfHLJfCMWjqtxCbwsM"
+   "full": "https://github.com/janzka/games-releases/releases/download/mahina-v0.1.1/mahina-0.1.1-macos.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/mahina-v0.1.1/mahina-0.1.1-macos.pck",
+   "sha256": "8059deff68890ba558c167080f85e98ec34093bea34e6e8604985fcdda94dd90",
+   "size": 17761840,
+   "signature": "N7R33IUJCLBntY8b6VMxmCYwSsNdqx9bmr7d6cu+GpU3Vfw54kxCzATIvqqNCcSzHhBvmxNZ7AaYzlmb5aE2KL4CTBOZxW4kuqqEaSYZzAQXE0d1tQlDSkmWmYNvO3p0V5AeCLIHJa8UJ5DZ31LBn3TKMcxFhq74tJUBvBS9iXiiA7RUa9z5oSx7NbyQLkxrbeVvPvxxDK/ituRuvrzl92KUdoPpMGBqtnxpvXRfVLxZLiCh7GMIoBB696zunW59EC3PKYZciVnP2M7g7X1F5CqSX/nnROUNe1mZpvUg5yOx5/lomFDwlejShbCQD+Owpzv17ceMjmEBTFSyNEE+gaMwEFPbVLkgFN8lTqyx5MmIyRlvD3FA9K36crEBYizadzCEgi83KFFt9Tcr2lH33rXRFuB7ZKQ0IQ+a3IrNSgr/znRlk0L4Z8ASXNVPt3rVTqDL+1TzvTMgIlbHG54JIJlQGPqZHE5eJ1bEdze0x3J5JyH2+2gS9u+sz24dJRKo"
   },
   "windows": {
-   "full": "https://github.com/janzka/games-releases/releases/download/mahina-v0.1.0/mahina-0.1.0-windows.zip",
-   "pck": "https://github.com/janzka/games-releases/releases/download/mahina-v0.1.0/mahina-0.1.0-windows.pck",
-   "sha256": "e9ef05cc27e90b194ab3fdcc2d60c4a4fd3b4b1c5b91f41a3f57ff1f1785460e",
-   "size": 15724436,
-   "signature": "d/BG+L16o78H/yggpiqbreWf3DhGjatFNmGD+TvS2F6UgKkyUxaTswu/hjFwj1WtchTmzAjvpxjzY/F3PBIh+rAnw4rBOFyPKIZs1XEkpWQGfb6XSHDaI5nCraNhhu/5KCNgDkAq5895j15rPbuevEjyp9X4BsSVWw1WEPBsYX5SUPYbsMIn6JP0TnvRayWG102BSEfiEWRjRPyS8+sO2ue/67aYzi81UucWBSdXLhwcqcVSjq9k9WVZmMYKN358eY4muAi/9WFzAYBIRMTZT77NQH096EGl06On2pGE+MSzRObQr9mB2gagB/qcozaGrW4OAZyH3u0bldYhSLqqs7+1Sc0Id2jOIXO3BWbHaNopauvga1/IF40hlUG3QLtPhLm1VtacvFbK+qHamDokDByA44Uc4ACWDnDyktbwvDVXgzjbKDXwOgZpUMqZ4MR9lPA3IqkotkbXDCNk5DVmXo1NNqgw2exoM9ElOT5dbpnuk/TiaNuA5twUv754X3zQ"
+   "full": "https://github.com/janzka/games-releases/releases/download/mahina-v0.1.1/mahina-0.1.1-windows.zip",
+   "pck": "https://github.com/janzka/games-releases/releases/download/mahina-v0.1.1/mahina-0.1.1-windows.pck",
+   "sha256": "19eadee2813caf4fa46851c4f2c5ff34f32b0049e839fb1364c838cd24aeebd9",
+   "size": 15724516,
+   "signature": "HZ+rcTwcpM/WPPbaFPdSBsH2VFJn5KkobZOtpicttb2V3SNVQf778dBpKTsvtUZmgG/7FN26Sy8cRPa73Fx+jQZV5K3+3XVr7KyLvC2y6wgQmZbJlvvR0MQ7cAkqkLX2hpKeKoHI7ufQlhxMC3PjHn7AkL1JNxNKgotpT7BGyrG1U8udKBT28i3YqkGaTLFcPVe09z9hj5CHBGLiJlPzyHmOGHe/rvATNpyzFuAvizDqFMRqAnshHf6E5B8hzCteOMluzP1sqfrmWX8CRABtS7dgf7/mnHJl88dV9pyeT5EJ59So8cfUh0fP+CTU23f1RqUZ0hxgxqWyJkVu4AhtHhxBTDhivS/zi+Yd3pgdN6H6v6jHf2Ehe7V/j9Br4HEgtNRAEhRT5dhHRKvYJszVtCpNj712gGw59jjpObZ6lNNR/r5L+WsvsVScm/9nndGDFgD4UEmAIibXQMVWq6xkRe8Lml9djUZoow9RrsaOKc6HERdq5HLE/58L4jts8iag"
+  },
+  "web": {
+   "zip": "mahina-0.1.1-web.zip",
+   "url": "https://games.1byte.fi/mahina/"
   }
  }
 }
