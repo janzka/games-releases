@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --card: #fffdf8; --ink: #1d1b18; --muted: #6b665c; --line: #e3ded3;
+    --accent: #2f6f5e; --accent-ink: #fff;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0e1114; --card: #171b20; --ink: #ece8e1; --muted: #9a958c; --line: #262c33;
+      --accent: #5fbf9f; --accent-ink: #0b0f12; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 0 16px; }
+  main { max-width: 760px; margin: 0 auto; padding-block: 48px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .lede { color: var(--muted); margin: 0 0 32px; }
+  .game { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px; margin-bottom: 16px; }
+  .game h2 { margin: 0; font-size: 1.3rem; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 2px 0 14px; }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .links a { text-decoration: none; padding: 8px 14px; border-radius: 8px;
+    border: 1px solid var(--line); color: var(--ink); font-weight: 500; }
+  .links a.play { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .links a:hover { border-color: var(--accent); }
+  details { margin-top: 32px; color: var(--muted); font-size: 0.92rem; }
+  summary { cursor: pointer; color: var(--ink); }
+  .empty { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Games</h1>
+  <p class="lede">Play in the browser, or download for macOS or Windows. Downloaded games offer their own updates.</p>
+  <div id="list"><p class="empty">Loading…</p></div>
+  <details>
+    <summary>Opening a download the first time</summary>
+    <p>The games aren't notarised, so the system asks once. <b>macOS:</b> open the app, then
+    System Settings › Privacy &amp; Security › Open Anyway. <b>Windows:</b> SmartScreen › More info › Run anyway.</p>
+  </details>
+</main>
+<script>
+(async () => {
+  const list = document.getElementById('list');
+  const el = (tag, props = {}, ...kids) => {
+    const e = Object.assign(document.createElement(tag), props);
+    e.append(...kids);
+    return e;
+  };
+  try {
+    const games = await (await fetch('games.json', {cache: 'no-cache'})).json();
+    const cards = [];
+    for (const id of games) {
+      const m = await (await fetch(`${id}/latest.json`, {cache: 'no-cache'})).json();
+      const links = el('div', {className: 'links'});
+      if (m.files.web) links.append(el('a', {className: 'play', href: `${id}/`, textContent: 'Play in browser'}));
+      if (m.files.macos) links.append(el('a', {href: m.files.macos.full, textContent: 'macOS'}));
+      if (m.files.windows) links.append(el('a', {href: m.files.windows.full, textContent: 'Windows'}));
+      links.append(el('a', {href: m.page, textContent: 'Release notes'}));
+      cards.push(el('section', {className: 'game'},
+        el('h2', {textContent: m.title}),
+        el('p', {className: 'meta', textContent: `Version ${m.version} · ${m.released}`}),
+        links));
+    }
+    list.replaceChildren(...(cards.length ? cards : [el('p', {className: 'empty', textContent: 'Nothing released yet.'})]));
+  } catch (e) {
+    list.replaceChildren(el('p', {className: 'empty', textContent: "The list didn't load. Try again in a moment."}));
+  }
+})();
+</script>
+</body>
+</html>
