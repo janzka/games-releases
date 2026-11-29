@@ -10,14 +10,9 @@ that the games read to offer an update. Nothing here is edited by hand: the priv
 
 ## The site
 
-`hosting/` runs games.1byte.fi on Dokploy: nginx serves the site, and a sync container
-fetches `site/` from this repo every two minutes and unpacks each game's newest web build
-from its release. A release is on the site within a few minutes, and nothing is deployed by
-hand. GitHub Pages isn't used for it, because Pages caps a site at 1 GB and the web builds
-are bigger than that together.
-
-In Dokploy, the site is a Compose service from this repo with `./hosting/docker-compose.yml` as
-its path, and the domain games.1byte.fi on the service `web`, port 80, with HTTPS.
+games.1byte.fi runs on Dokploy from the private studio repo. It fetches `site/` from this
+repo every two minutes and unpacks each game's newest web build from its release, so a
+release is on the site within a few minutes. `site/` is that data: keep it here.
 
 ## Opening a download
 
